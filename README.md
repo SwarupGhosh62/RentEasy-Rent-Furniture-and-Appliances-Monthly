@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RentEase – Furniture & Appliance Rental Platform
 
 A web platform where students and working professionals rent furniture and appliances on flexible monthly plans, with delivery, pickup, maintenance support and an admin dashboard.
@@ -52,3 +53,6 @@ Placing an order atomically reduces a product's `available` count. Marking an or
 ## Troubleshooting
 - *"We could not load products"* – the API is not running, or MongoDB is not reachable. Check the backend terminal.
 - *Empty catalog* – run `npm run seed` inside `backend`.
+=======
+# RentEasy-Rent-Furniture-and-Appliances-Monthly
+>>>>>>> 7d273c87d0296b582e59c91a2126b86762beeb0b
